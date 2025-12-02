@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>DECA Test Generator — AI Assisted</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.min.js"></script>
+  <script src="https://unpkg.com/tesseract.js@4.0.2/dist/tesseract.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.4.19/mammoth.browser.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <header><h1>DECA Test Generator — AI Assisted</h1>
+    <p class="lead">Upload PDFs/DOCX/CSV/JSON. Improved answer detection (inline + end-of-file) and AI heuristics.</p></header>
+
+    <section class="uploader">
+      <label class="btn">Add files (PDF / DOCX / CSV / JSON)
+        <input id="fileInput" type="file" multiple accept=".pdf,.docx,.csv,.json,application/pdf,application/json" />
+      </label>
+      <button id="build" class="btn primary">Build & Analyze Bank</button>
+      <button id="take" class="btn" disabled>Take Test (open new page)</button>
+      <div id="fileList" class="file-list"></div>
+      <div id="status" class="status"></div>
+    </section>
+
+    <footer><small>Bank is stored in browser localStorage for the test session. For privacy, do not store sensitive PDFs.</small></footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

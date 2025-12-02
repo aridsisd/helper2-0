@@ -1,0 +1,14 @@
+
+:root{--bg:#071026;--accent:#06b6d4;--muted:#9aa8b6;--white:#eef6fb}
+body{font-family:system-ui,Arial;background:linear-gradient(180deg,#021025,#071026);color:var(--white);margin:0;padding:20px}
+.container{max-width:800px;margin:0 auto}
+.btn{padding:8px 12px;border-radius:8px;border:1px solid rgba(255,255,255,0.06);background:transparent;color:var(--accent);cursor:pointer;margin-right:8px}
+.btn.primary{background:linear-gradient(90deg,var(--accent),#60a5fa);color:#021022;border:none}
+.uploader{background:rgba(255,255,255,0.02);padding:14px;border-radius:10px}
+.file-list{margin-top:10px;color:var(--muted)}
+.status{margin-top:8px;color:var(--muted)}
+.timer{float:right;font-weight:700;background:#071933;padding:6px 10px;border-radius:6px;color:var(--accent)}
+.q{background:rgba(255,255,255,0.02);padding:12px;border-radius:8px;margin-top:12px}
+.prompt{font-weight:700;margin-bottom:8px}
+.choices label{display:block;margin:6px 0}
+.controls{margin-top:12px}
